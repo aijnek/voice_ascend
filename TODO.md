@@ -1,0 +1,2 @@
+- liveapi_sample.pyはgemini-live-2.5-flash-previewやgemini-2.5-flash-preview-native-audio-dialogで音声会話するコード．後者のほうがquotaが厳しい（１日5requestまで）.　これをtext outputにして文字起こし用途に書き換える必要がある．ただし，navive-audio-dialogのほうはtext outputがどの扱えるのかは不明．gemini-live-2.5-flash-previewのほうは，音声出力はまだTTSをかませているようで，日本語の発話は不自然で漢字部分が抜けたりする．音声outputさせるならnative-audio-dialogを使いたい
+https://ai.google.dev/gemini-api/docs/models?hl=ja
